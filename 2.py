@@ -1,28 +1,14 @@
-try:
-    a=int(input("a  :"))
-    amal=input("amal kriting")
-    b=int(input("b :"))
- 
-    while True:
+a =[1,4,2,5,7]
 
-        if amal=="+":
-            print(a+b)
-            break
-        elif amal=="-":
-            print(a-b)
-            break
-        elif amal=="*":
-            print(a*b)
-            break
-        elif amal=="/":
-            print(a/b)
-            break
+try:
+    i = int(input("indekis kirting "))
+    print(a[i])
+
+except IndexError:
+    print("bunaqa index yuq ")
 
 except ValueError:
-    print("Faqat son qabul qiladi !!!")
-except ZeroDivisionError:
-    print("o ga bolib bolmaydi :")
-else:
-    print("Natija :")
+    print("faqat son kirting ")
+
 finally:
-    print()
+    print("mana tugadi ")

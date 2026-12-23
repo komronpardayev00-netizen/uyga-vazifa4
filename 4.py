@@ -1,6 +1,12 @@
-a = ["olma", "tarvuz", "nok"] 
+import random
+import string
 
-s =list(filter(lambda x: len(x) >=5, a))
+b = string.ascii_letters+string.digits
 
+p=""
 
-print(s)
+for i in range(4):
+    be= random.choice(b)
+    p+=be
+
+print(p)

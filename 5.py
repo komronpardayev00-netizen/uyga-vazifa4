@@ -1,13 +1,11 @@
-from functools import reduce
+import datetime
 
-mahsulot={
-    "Teefon": 200000,
-    "Sichqoncha": 50000,
-    "Klaviatura": 80000,
-    "Monitor": 150000,
-    "Quloqchin": 60000
- }
+tuglgan = datetime.date(datetime.date.today().year,8, 12)
 
-natija = reduce(lambda summa, x: x , list(filter(lambda x : x < 100000, mahsulot.values())), 0)
+bugun = datetime.date.today()
 
-print(natija)
+if bugun < tuglgan:
+    print(tuglgan - bugun)
+else :
+    tuglgan = datetime.date(datetime.date.today().year + 1, 10, 1)
+    print(tuglgan - bugun)
