@@ -1,14 +1,14 @@
-a =[1,4,2,5,7]
+with open("baholar.txt", "r") as f:
+    otgan = open("otgan.txt", "w")
+    qoldi = open("qoldi.txt", "w")
 
-try:
-    i = int(input("indekis kirting "))
-    print(a[i])
+    for qator in f:
+        ism, ball = qator.strip().split(",")
 
-except IndexError:
-    print("bunaqa index yuq ")
+        if int(ball) > 70:
+            otgan.write(qator)
+        else:
+            qoldi.write(qator)
 
-except ValueError:
-    print("faqat son kirting ")
-
-finally:
-    print("mana tugadi ")
+    otgan.close()
+    qoldi.close()

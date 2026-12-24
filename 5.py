@@ -1,11 +1,19 @@
-import datetime
+def nusxa(manba: list, nishon):
+    if manba == []:
+        return False
+    
+    nishon = manba
+    nishon.reverse()
+    print(nishon)
+    return True
 
-tuglgan = datetime.date(datetime.date.today().year,8, 12)
+with open("fiiles.txt", encoding="utf-8") as f:
+    manba = f.readlines()
+    print(manba)
 
-bugun = datetime.date.today()
-
-if bugun < tuglgan:
-    print(tuglgan - bugun)
-else :
-    tuglgan = datetime.date(datetime.date.today().year + 1, 10, 1)
-    print(tuglgan - bugun)
+    nishon = []   
+    result = nusxa(manba, nishon)
+    if result == True:
+        print("Manba muvofaqiyatli kuchirildi")
+    else:
+        print("Manba muvofaqiyatsiz kuchirildi!")

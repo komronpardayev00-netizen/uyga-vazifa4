@@ -1,14 +1,13 @@
-while True:
-    try: 
-        a =input("tel raqam kirting  ")
-        if a.isdigit() and len(a) == 9 :
-            print("tug'ri raqam ")
-            break
-        
-        else:
-            print("TULIQ kirting ")
-            
-    except ValueError:
-        print("faqat son kirting ")
+with open("a.txt",  encoding="utf=8") as a:
+    sonlar = []
 
-    
+    for qator in a:
+        sonlar.append(int (qator))
+
+y = sum(sonlar)
+ka= max(sonlar)
+orta = y / len(sonlar)
+
+print("Yig'indi:", y)
+print("Eng katta:", ka)
+print("O'rtacha:", orta)

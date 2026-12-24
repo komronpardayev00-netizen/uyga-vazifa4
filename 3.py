@@ -1,19 +1,10 @@
-import math 
+with open("matn.txt", "r") as f:
+    matn = f.read()
 
-def k(a):
-    return a*a
+qa = len(matn.splitlines())
+soz = len(matn.split())
+belgi = len(matn)
 
-def tu(a,b):
-    return  a*b
-
-def d(r):
-    return math.pi *r**2
-
-
-
-from math import ceil, floor
-from geo import k, tu, d
-
-print(k(2))
-print(tu(2,3))
-print(floor(d(3)))
+print("Qatorlar:", qa)
+print("So'zlar:", soz)
+print("Belgilar:", belgi)

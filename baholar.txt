@@ -1,0 +1,4 @@
+Ali,85
+Vali,60
+Aziza,90
+Sardor,55
