@@ -1,19 +1,33 @@
-def nusxa(manba: list, nishon):
-    if manba == []:
+def nusxa(manbastr, nishon):
+    if not manbastr:
         return False
-    
-    nishon = manba
-    nishon.reverse()
-    print(nishon)
+
+    teskari_satrlar = manbastr[::-1]
+
+    with open(nishon, "w", encoding="utf-8") as chiqish:
+        chiqish.writelines(teskari_satrlar)
+
     return True
 
-with open("fiiles.txt", encoding="utf-8") as f:
-    manba = f.readlines()
-    print(manba)
 
-    nishon = []   
-    result = nusxa(manba, nishon)
-    if result == True:
-        print("Manba muvofaqiyatli kuchirildi")
+def main():
+    manba_fayl = "files.txt"
+    nishonf = "natija.txt"
+
+    try:
+        with open(manba_fayl, "r", encoding="utf-8") as k:
+            s = k.readlines()
+    except FileNotFoundError:
+        print("fayl yo'q")
+        return
+
+    if nusxa(s, nishonf):
+        print("Muvaffaqiyatli yozildi:", nishonf)
     else:
-        print("Manba muvofaqiyatsiz kuchirildi!")
+        print("Manba fayl bo'sh")
+
+
+if __name__ == "__main__":
+    main()
+
+# sal yordam oldim lekin uzim yozdim
